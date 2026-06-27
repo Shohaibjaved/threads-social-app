@@ -1,0 +1,362 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: #f6f7f8;
+  color: #111;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 80px;
+  background: #fff;
+  border-right: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 32px;
+  gap: 24px;
+  z-index: 100;
+}
+
+.sidebar a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #222;
+  text-decoration: none;
+  font-size: 24px;
+  opacity: 0.85;
+  transition: opacity 0.15s;
+}
+
+.sidebar a:hover {
+  opacity: 1;
+}
+
+.nav-label {
+  font-size: 12px;
+  margin-top: 4px;
+  color: #888;
+}
+
+.page {
+  margin-left: 100px;
+}
+
+/* ================= AUTH (LOGIN / REGISTER) ================= */
+.auth-page {
+  max-width: 360px;
+  margin: 70px auto;
+  background: #fff;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.app-title {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 24px;
+  color: #000;
+}
+
+.auth-page input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.auth-page button {
+  width: 100%;
+  padding: 12px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-text {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.auth-text span {
+  color: #1d9bf0;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* ================= PAGE ================= */
+.page {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 8px;
+}
+
+.page h2 {
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+/* ================= THREAD CARD ================= */
+.thread-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 14px;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border-left: 4px solid #1d9bf0;
+}
+
+/* HEADER */
+.thread-header {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.username {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.time {
+  font-size: 12px;
+  color: #777;
+}
+
+/* TEXT */
+.thread-text {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 10px 0;
+}
+
+/* ACTIONS */
+.thread-actions {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.like-btn {
+  background: #f1f1f1;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.like-btn.liked {
+  background: #ffecec;
+  color: #e0245e;
+  transform: scale(1.15);
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #e0245e;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ================= COMMENT ================= */
+.comment-input {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+/* ================= CREATE THREAD ================= */
+textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  resize: none;
+}
+
+.page button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ================= PROFILE ================= */
+.profile {
+  background: #fff;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.profile h2 {
+  margin-bottom: 10px;
+}
+
+.profile p {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.profile .stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 16px 0;
+}
+
+.profile .stats div {
+  text-align: center;
+}
+
+.profile .stats b {
+  font-size: 18px;
+}
+/* ================= DARK MODE ================= */
+.dark {
+  background: #0f0f0f;
+  color: #eee;
+  min-height: 100vh;
+}
+
+.dark .navbar {
+  background: #000;
+}
+
+.dark .auth-page,
+.dark .thread-card,
+.dark .profile {
+  background: #1a1a1a;
+  color: #eee;
+}
+
+.dark input,
+.dark textarea {
+  background: #111;
+  color: #eee;
+  border: 1px solid #333;
+}
+
+.dark .like-btn {
+  background: #222;
+}
+
+.theme-btn {
+  background: transparent;
+  border: none;
+  color: #222;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.dark .theme-btn {
+  color: #eee;
+}
+
+/* Dark mode sidebar/navbar */
+.dark .sidebar {
+  background: #000;
+  border-right-color: #333;
+}
+
+.dark .sidebar a {
+  color: #eee;
+}
+
+.dark .nav-label {
+  color: #aaa;
+}
+
+/* ================= USER PROFILE ================= */
+.user-profile {
+  background: #fff;
+  padding: 22px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.avatar.big {
+  width: 80px;
+  height: 80px;
+  font-size: 30px;
+  margin: 0 auto 10px;
+}
+
+.profile-info {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.profile-info p {
+  margin-bottom: 4px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 16px 0;
+}
+
+.stats div {
+  text-align: center;
+}
+
+.stats b {
+  font-size: 18px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 14px;
+  color: #1d9bf0;
+  text-decoration: none;
+  font-weight: 500;
+}
